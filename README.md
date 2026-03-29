@@ -52,6 +52,14 @@ Embedded Hardware & Firmware Engineer | PCB Design | STM32 | Altium
 </p>
 
 ---
+## ⚙️ Tools I Use
+
+<p>
+<img src="https://img.shields.io/badge/Altium-Designer-red" />
+<img src="https://img.shields.io/badge/STM32-ARM-blue" />
+<img src="https://img.shields.io/badge/Embedded-C-green" />
+<img src="https://img.shields.io/badge/Python-yellow" />
+</p>
 
 ## 📫 Contact
 
